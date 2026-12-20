@@ -1,0 +1,238 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #14263e;
+  background: #ffffff;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.header {
+  min-height: 82px;
+  padding: 14px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-bottom: 1px solid #e7e9ed;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #12243c;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: #f5a91d;
+  color: #14263e;
+  font-size: 34px;
+  transform: rotate(-8deg);
+}
+
+.nav { display: flex; gap: 28px; font-weight: 600; }
+.nav a:hover, .footer a:hover { color: #e99b0d; }
+.menu-button { display: none; font-size: 28px; }
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  padding: 75px 5%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(8,22,40,.88), rgba(8,22,40,.48)),
+    url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1800&q=85") center/cover;
+}
+
+.hero-content { max-width: 760px; }
+.trust-pill {
+  display: inline-block;
+  padding: 9px 20px;
+  border: 1px solid rgba(255,255,255,.5);
+  border-radius: 30px;
+  background: rgba(255,255,255,.12);
+  font-weight: 700;
+}
+.hero h1 { font-size: clamp(48px, 7vw, 78px); line-height: 1.06; margin: 28px 0; letter-spacing: -2px; }
+.hero h1 span { color: #f5a91d; }
+.hero p { max-width: 680px; color: #d2d8e0; font-size: 22px; margin-bottom: 32px; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 15px; }
+.button {
+  display: inline-block;
+  padding: 15px 28px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+}
+.button-gold { background: #f5a91d; color: #17283e; }
+.button-gold:hover { background: #e99b0d; }
+.button-outline { border: 1px solid #d5dce5; color: white; }
+.hero-stats { display: flex; gap: 45px; margin-top: 45px; }
+.hero-stats div { border-left: 4px solid #f5a91d; padding-left: 17px; display: flex; flex-direction: column; }
+.hero-stats strong { font-size: 30px; }
+.hero-stats span { color: #c0cad6; }
+
+.section { padding: 90px 5%; }
+.booking { background: #f7f8fa; padding-top: 70px; padding-bottom: 70px; }
+.booking-card {
+  max-width: 760px;
+  margin: auto;
+  padding: 42px;
+  background: white;
+  border-radius: 28px;
+  box-shadow: 0 12px 35px rgba(15,35,58,.08);
+}
+.tabs { display: flex; background: #eff2f7; border-radius: 14px; padding: 7px; margin-bottom: 35px; }
+.tabs span { width: 50%; text-align: center; padding: 13px; font-weight: 700; color: #738094; }
+.tabs .active-tab { background: white; color: #14263e; border-radius: 10px; box-shadow: 0 3px 12px #dfe3e9; }
+.booking-card h2 { font-size: 32px; margin-bottom: 25px; }
+.booking-card label { display: block; font-weight: 700; margin: 18px 0 8px; }
+.booking-card input, .booking-card select {
+  width: 100%;
+  padding: 17px;
+  border: 1px solid #d7dce2;
+  border-radius: 12px;
+  font-size: 17px;
+  color: #14263e;
+  background: white;
+}
+.full-button { display: block; margin-top: 25px; }
+
+.section-heading { max-width: 760px; margin-bottom: 45px; }
+.section-heading h2 { font-size: clamp(34px, 5vw, 54px); line-height: 1.12; margin: 12px 0 20px; letter-spacing: -1px; }
+.section-heading p { color: #778293; font-size: 20px; }
+.eyebrow { color: #c88b12; font-weight: 800; letter-spacing: 3px; }
+.centered { text-align: center; margin-left: auto; margin-right: auto; }
+
+.ride-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.ride-card, .step-card, .story-card {
+  background: white;
+  border: 1px solid #e0e4e8;
+  border-radius: 22px;
+  padding: 32px;
+  box-shadow: 0 7px 22px rgba(20,38,62,.035);
+}
+.ride-icon { width: 76px; height: 76px; display: grid; place-items: center; border-radius: 20px; background: #fff3d8; font-size: 32px; margin-bottom: 28px; }
+.ride-icon.blue { background: #eaf4fc; }
+.ride-icon.mint { background: #e6f7f3; }
+.ride-icon.lilac { background: #f3eafa; }
+.ride-card h3 { font-size: 25px; font-weight: 500; }
+.ride-card p { color: #7c8796; margin-bottom: 35px; }
+.from { display: block; color: #9ba4af; font-size: 13px; }
+.price { display: block; font-size: 29px; margin-bottom: 22px; }
+.ride-card a { color: #b47b0b; font-weight: 700; font-size: 17px; }
+
+.steps-section { background: #f7f8fa; }
+.steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.step-card { padding: 40px; }
+.step-card span { color: #c88b12; font-weight: 800; font-size: 20px; }
+.step-card h3 { margin: 30px 0 12px; font-size: 25px; }
+.step-card p { color: #7c8796; font-size: 18px; }
+
+.rentals-section { background: #fff; }
+.button-light { border: 1px solid #d3d9e0; margin-top: 25px; }
+.car-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; }
+.car-card { border: 1px solid #e0e4e8; border-radius: 22px; overflow: hidden; box-shadow: 0 8px 25px rgba(20,38,62,.06); }
+.car-photo { height: 260px; background-size: cover; background-position: center; position: relative; }
+.car-one { background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80"); }
+.car-two { background-image: url("https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1000&q=80"); }
+.car-three { background-image: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=80"); }
+.car-four { background-image: url("https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=80"); }
+.car-tag { position: absolute; top: 18px; left: 18px; padding: 8px 16px; border-radius: 30px; background: #f5a91d; font-weight: 700; }
+.heart { position: absolute; top: 16px; right: 18px; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: white; font-size: 27px; }
+.car-info { padding: 25px; }
+.car-title { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.car-title h3 { font-size: 25px; }
+.car-title b { color: #c88b12; }
+.car-info > p { color: #9aa3af; margin-bottom: 20px; }
+.car-details { border-top: 1px solid #e5e8ec; border-bottom: 1px solid #e5e8ec; padding: 18px 0; color: #788494; }
+.car-bottom { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 20px; }
+.car-bottom strong { font-size: 23px; }
+.car-bottom small { display: block; font-size: 13px; color: #9aa3af; font-weight: 400; }
+.car-bottom a { background: #f5a91d; border-radius: 10px; padding: 10px 17px; font-weight: 700; }
+
+.why-section { background: #102641; color: white; }
+.why-section .section-heading h2 { color: white; }
+.why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.why-card { padding: 42px; background: #1c3553; border: 1px solid #38506b; border-radius: 22px; }
+.why-card > span { color: #f5a91d; font-size: 38px; }
+.why-card h3 { font-size: 25px; margin: 28px 0 12px; }
+.why-card p { color: #aab7c7; font-size: 18px; }
+
+.app-section { background: #fffbed; display: flex; align-items: center; justify-content: space-between; gap: 50px; overflow: hidden; }
+.app-copy { max-width: 590px; }
+.app-copy h2 { font-size: clamp(36px, 5vw, 54px); line-height: 1.12; margin: 15px 0; }
+.app-copy p { color: #778293; font-size: 20px; margin-bottom: 28px; }
+.store-buttons { display: flex; flex-wrap: wrap; gap: 15px; }
+.store-buttons a { background: #102641; color: white; padding: 14px 22px; border-radius: 12px; min-width: 190px; line-height: 1.4; }
+.store-buttons strong { font-size: 18px; }
+.phone-art { width: 290px; height: 470px; flex-shrink: 0; border: 12px solid #102641; border-radius: 48px; background: white; padding: 25px 18px; transform: rotate(-5deg); box-shadow: 0 15px 35px #d8d4c6; }
+.phone-top { font-size: 23px; margin: 15px 0 30px; }
+.phone-map { height: 230px; background: repeating-linear-gradient(45deg,#e8f2fa,#e8f2fa 12px,#f3f8fc 12px,#f3f8fc 24px); border-radius: 20px; display: grid; place-items: center; color: #8797a8; text-align: center; }
+.arrival { margin-top: 18px; padding: 15px; background: white; border-radius: 15px; box-shadow: 0 5px 20px #dfe3e9; }
+
+.stories-section { background: #f7f8fa; }
+.story-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.story-card { padding: 38px; }
+.stars { color: #e7a21b; font-size: 25px; letter-spacing: 4px; }
+.story-card > p { color: #596575; font-size: 20px; margin: 25px 0 35px; }
+.person { display: flex; align-items: center; gap: 15px; }
+.person > span { width: 55px; height: 55px; display: grid; place-items: center; border-radius: 50%; background: #e9f3fb; font-size: 23px; font-weight: 700; }
+.person b, .person small { display: block; }
+.person small { color: #9aa3af; margin-top: 3px; }
+
+.footer { background: #0d2037; color: white; padding: 55px 5%; text-align: center; }
+.footer-brand { justify-content: center; color: white; }
+.footer p { color: #aab7c7; margin: 12px 0 22px; }
+.footer div { display: flex; justify-content: center; gap: 25px; margin-bottom: 25px; }
+.footer small { color: #8998aa; }
+
+@media (max-width: 900px) {
+  .nav { gap: 14px; font-size: 14px; }
+  .ride-grid { grid-template-columns: repeat(2, 1fr); }
+  .car-photo { height: 220px; }
+}
+
+@media (max-width: 620px) {
+  .header { min-height: 76px; }
+  .brand { font-size: 27px; }
+  .brand-icon { width: 44px; height: 44px; }
+  .nav { display: none; }
+  .menu-button { display: block; }
+  .hero { min-height: 700px; padding: 55px 5%; background-position: center; }
+  .hero h1 { font-size: 52px; }
+  .hero p { font-size: 18px; }
+  .hero-stats { gap: 25px; }
+  .section { padding: 65px 5%; }
+  .booking-card { padding: 25px 20px; }
+  .booking-card h2 { font-size: 27px; }
+  .section-heading p { font-size: 18px; }
+  .ride-grid, .steps-grid, .car-grid, .why-grid, .story-grid { grid-template-columns: 1fr; }
+  .ride-card { padding: 28px; }
+  .step-card { padding: 30px; }
+  .car-photo { height: 230px; }
+  .app-section { flex-direction: column; align-items: flex-start; }
+  .phone-art { align-self: center; margin-top: 15px; }
+  .footer div { flex-wrap: wrap; }
+}

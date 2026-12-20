@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raahi | Every journey, made simple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="home">
+    <a class="brand" href="#home">
+      <span class="brand-icon">↝</span>
+      <span>Raahi</span>
+    </a>
+    <nav class="nav">
+      <a href="#rides">Rides</a>
+      <a href="#rentals">Car rentals</a>
+      <a href="#why">Why Raahi</a>
+      <a href="#stories">Reviews</a>
+    </nav>
+    <a class="menu-button" href="#booking" aria-label="Go to booking">☰</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="trust-pill">✧ &nbsp; Pakistan's trusted travel partner</div>
+      <h1>Every journey,<br><span>made simple.</span></h1>
+      <p>Book a safe ride across town or rent the perfect car for your next adventure—all in one place.</p>
+      <div class="hero-buttons">
+        <a class="button button-gold" href="#booking">Book a ride &nbsp; →</a>
+        <a class="button button-outline" href="#rentals">Rent a car</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>2M+</strong><span>rides completed</span></div>
+        <div><strong>4.8</strong><span>average rating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section class="booking section" id="booking">
+    <div class="booking-card">
+      <div class="tabs"><span class="active-tab">Ride</span><span>Rent a car</span></div>
+      <h2>Where are you going?</h2>
+      <form>
+        <label for="pickup">Pickup</label>
+        <input id="pickup" type="text" placeholder="Enter pickup location">
+        <label for="dropoff">Drop-off</label>
+        <input id="dropoff" type="text" placeholder="Where to?">
+        <label for="ride-type">Ride type</label>
+        <select id="ride-type">
+          <option>Select ride type</option>
+          <option>Bike</option>
+          <option>Car</option>
+          <option>AC Car</option>
+          <option>Rickshaw</option>
+        </select>
+        <a class="button button-gold full-button" href="#rides">Find a ride &nbsp; →</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- RIDE OPTIONS -->
+  <section class="section" id="rides">
+    <div class="section-heading">
+      <span class="eyebrow">MOVE YOUR WAY</span>
+      <h2>A ride for every moment</h2>
+      <p>Affordable everyday options, professional captains and clear prices before you book.</p>
+    </div>
+    <div class="ride-grid">
+      <article class="ride-card"><div class="ride-icon">🚲</div><h3>Bike</h3><p>1 passenger</p><span class="from">FROM</span><strong class="price">Rs. 60</strong><a href="#booking">Book now →</a></article>
+      <article class="ride-card"><div class="ride-icon blue">🚘</div><h3>Car</h3><p>4 passengers</p><span class="from">FROM</span><strong class="price">Rs. 150</strong><a href="#booking">Book now →</a></article>
+      <article class="ride-card"><div class="ride-icon mint">❄</div><h3>AC Car</h3><p>4 passengers</p><span class="from">FROM</span><strong class="price">Rs. 220</strong><a href="#booking">Book now →</a></article>
+      <article class="ride-card"><div class="ride-icon lilac">◉</div><h3>Rickshaw</h3><p>3 passengers</p><span class="from">FROM</span><strong class="price">Rs. 100</strong><a href="#booking">Book now →</a></article>
+    </div>
+  </section>
+
+  <!-- THREE STEPS -->
+  <section class="steps-section section">
+    <div class="section-heading centered">
+      <span class="eyebrow">SIMPLE BY DESIGN</span>
+      <h2>From here to there in<br>three steps</h2>
+    </div>
+    <div class="steps-grid">
+      <article class="step-card"><span>01</span><h3>Tell us where</h3><p>Set your pickup and destination.</p></article>
+      <article class="step-card"><span>02</span><h3>Choose your ride</h3><p>See options and upfront fares.</p></article>
+      <article class="step-card"><span>03</span><h3>Ride with confidence</h3><p>Track, share and pay your way.</p></article>
+    </div>
+  </section>
+
+  <!-- RENTALS -->
+  <section class="section rentals-section" id="rentals">
+    <div class="section-heading">
+      <span class="eyebrow">EXPLORE MORE</span>
+      <h2>Popular rentals in Lahore</h2>
+      <p>Well-maintained cars for workdays, weekends and everything between.</p>
+      <a class="button button-light" href="#rentals-list">View all cars &nbsp; →</a>
+    </div>
+    <div class="car-grid" id="rentals-list">
+      <article class="car-card">
+        <div class="car-photo car-one"><span class="car-tag">Hatchback</span><span class="heart">♡</span></div>
+        <div class="car-info"><div class="car-title"><h3>Suzuki Alto</h3><b>★ 4.7</b></div><p>or similar</p><div class="car-details">♙ 5 &nbsp;&nbsp; ◉ Auto &nbsp;&nbsp; ⛽ Petrol</div><div class="car-bottom"><strong>Rs. 4,500 <small>/ day</small></strong><a href="#booking">View car</a></div></div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo car-two"><span class="car-tag">Sedan</span><span class="heart">♡</span></div>
+        <div class="car-info"><div class="car-title"><h3>Honda City</h3><b>★ 4.9</b></div><p>or similar</p><div class="car-details">♙ 5 &nbsp;&nbsp; ◉ Auto &nbsp;&nbsp; ⛽ Petrol</div><div class="car-bottom"><strong>Rs. 8,500 <small>/ day</small></strong><a href="#booking">View car</a></div></div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo car-three"><span class="car-tag">Popular</span><span class="heart">♡</span></div>
+        <div class="car-info"><div class="car-title"><h3>Toyota Corolla</h3><b>★ 4.8</b></div><p>or similar</p><div class="car-details">♙ 5 &nbsp;&nbsp; ◉ Auto &nbsp;&nbsp; ⛽ Petrol</div><div class="car-bottom"><strong>Rs. 12,500 <small>/ day</small></strong><a href="#booking">View car</a></div></div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo car-four"><span class="car-tag">Van</span><span class="heart">♡</span></div>
+        <div class="car-info"><div class="car-title"><h3>Toyota Hiace</h3><b>★ 4.8</b></div><p>or similar</p><div class="car-details">♙ 12 &nbsp;&nbsp; ◉ Auto &nbsp;&nbsp; ⛽ Diesel</div><div class="car-bottom"><strong>Rs. 18,000 <small>/ day</small></strong><a href="#booking">View car</a></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- WHY RAAHI -->
+  <section class="why-section section" id="why">
+    <div class="section-heading centered">
+      <span class="eyebrow">WHY RAAHI</span>
+      <h2>Built around your<br>peace of mind</h2>
+    </div>
+    <div class="why-grid">
+      <article class="why-card"><span>♧</span><h3>Verified captains</h3><p>Identity and vehicle checks for every captain.</p></article>
+      <article class="why-card"><span>＄</span><h3>Clear, fixed fares</h3><p>Know the price before you start your ride.</p></article>
+      <article class="why-card"><span>♧</span><h3>Here, 24/7</h3><p>Real people ready to help at any hour.</p></article>
+      <article class="why-card"><span>▱</span><h3>Pay your way</h3><p>Cash, card, Easypaisa or JazzCash.</p></article>
+    </div>
+  </section>
+
+  <!-- APP PROMOTION -->
+  <section class="app-section section">
+    <div class="app-copy">
+      <span class="eyebrow">RAAHI IN YOUR POCKET</span>
+      <h2>Wherever you're going, we're ready</h2>
+      <p>Book rides, track your captain, manage rentals and get support from one simple app.</p>
+      <div class="store-buttons"><a href="#stories">▯ &nbsp; Download on the<br><strong>App Store</strong></a><a href="#stories">✧ &nbsp; Get it on<br><strong>Google Play</strong></a></div>
+    </div>
+    <div class="phone-art"><div class="phone-top">🟨 <b>Raahi</b></div><div class="phone-map">Your route appears here</div><div class="arrival">Your captain is arriving<br><b>2 min away</b></div></div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section stories-section" id="stories">
+    <div class="section-heading centered"><span class="eyebrow">RIDER STORIES</span><h2>Pakistan moves with<br>Raahi</h2></div>
+    <div class="story-grid">
+      <article class="story-card"><div class="stars">★★★★★</div><p>“The upfront fare and live tracking make my daily commute completely stress-free.”</p><div class="person"><span>A</span><div><b>Ayesha Khan</b><small>Lahore</small></div></div></article>
+      <article class="story-card"><div class="stars">★★★★★</div><p>“I rented a clean Corolla for our family trip. The whole process took minutes.”</p><div class="person"><span>H</span><div><b>Hamza Ali</b><small>Karachi</small></div></div></article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-icon">↝</span><span>Raahi</span></a>
+    <p>Every journey, made simple.</p>
+    <div><a href="#rides">Rides</a><a href="#rentals">Rentals</a><a href="#why">About Raahi</a></div>
+    <small>© 2026 Raahi. All rights reserved.</small>
+  </footer>
+
+</body>
+</html>
